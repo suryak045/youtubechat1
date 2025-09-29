@@ -1,0 +1,5 @@
+streamlit
+lanchain-community
+langchain
+Pytube
+python-dotenv
